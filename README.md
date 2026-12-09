@@ -1,98 +1,95 @@
 # Nyi Nyi Lynn
 
-### Web Developer | Full-Stack Development | Software Engineering
+### Full-Stack Web Developer | Software Engineer
 
-I'm a Web Developer passionate about building modern, functional, and reliable web applications. I enjoy transforming ideas into practical software solutions through thoughtful design, clean code, and effective problem-solving.
+Computer Science student at the University of Computer Studies (Taungoo), passionate about designing and developing practical software solutions.
 
-My interests span both frontend and backend development, with a focus on creating seamless user experiences, well-structured application architectures, and maintainable software systems.
+I have a strong interest in web application development, full-stack engineering, and software architecture. My experience spans frontend development, backend systems, database management, and application development using various programming languages and frameworks.
 
-I continuously explore new technologies, improve my development practices, and build projects that strengthen my skills as a software developer.
+I enjoy exploring new technologies, solving technical problems, and continuously improving my software development skills through hands-on projects and practical experience.
 
 ---
 
-## Technical Skills
+### Technical Skills
 
 **Programming Languages**
 - JavaScript
 - TypeScript
 - Java
 - Python
+- C#
+- C++
+- PHP
+- Dart
 
 **Frontend Development**
 - HTML5
 - CSS3
 - React
-- Responsive Web Design
 
-**Backend Development**
+**Backend Development & Frameworks**
 - Node.js
-- NestJS
+- Express.js
+- Laravel
 - Spring Boot
-- RESTful API Development
+- ASP.NET
 
-**Database & ORM**
-- PostgreSQL
+**Mobile Application Development**
+- Flutter
+
+**Databases**
 - MySQL
-- Redis
-- Prisma ORM
+- PostgresSQL
+- MongoDB
+- Supabase
 
-**Tools & Platforms**
-- Git & GitHub
+**Other Technologies & Tools**
+- Odoo ERP
+- Git
+- GitHub
 - Docker
-- Postman
-- Swagger / OpenAPI
-- Cloudinary
-- VS Code
 
 ---
 
-## Featured Projects
+### Projects & Development Experience
 
-### E-Commerce Platform
-A full-featured e-commerce application focused on delivering essential online shopping functionality through a structured backend architecture.
-
-**Technologies:** NestJS, TypeScript, PostgreSQL, Prisma, Redis
-
-- Authentication and authorization
-- Product and category management
-- Inventory management
-- Shopping cart and order processing
-- Payment management
-
-### Myanmar Spelling Correction System
-An NLP-powered application designed to identify and correct Myanmar spelling errors at word, sentence, and paragraph levels.
-
-**Technologies:** Python, Hugging Face Transformers, mBART, ByT5, Streamlit
-
-- Transformer-based language models
-- Dataset preparation and processing
-- Model training and evaluation
-- Interactive user interface
-
-### Telegram Movie Bot
-An automated movie content management and publishing system built on serverless infrastructure.
-
-**Technologies:** JavaScript, Cloudflare Workers, Telegram Bot API, TMDB API, Gemini API
-
-- Automated movie information retrieval
-- Movie metadata and poster integration
-- AI-assisted content generation
-- Automated Telegram channel publishing
+| Project | Technologies |
+|---|---|
+| Movie Website | HTML, CSS, JavaScript |
+| Inventory Management System | J2EE, JavaScript |
+| Point of Sale (POS) System | J2EE, JavaScript |
+| Pagoda Website | WordPress |
+| Job Finder Website | PHP, Laravel |
+| University Forum | C#, ASP.NET |
+| Optical Mark Recognition System | Python, Computer Vision |
+| Gym Management System | Java, Spring Boot |
+| Online Bus Ticket System | Java, RMI |
 
 ---
 
-## Currently Exploring
+### Areas of Interest
 
-- Modern frontend development
-- Full-stack application architecture
-- Advanced TypeScript and JavaScript
+- Full-Stack Web Development
+- Enterprise Application Development
+- Backend Architecture
+- Database Design and Management
+- Mobile Application Development
+- Software Engineering and System Design
+
+---
+
+### Currently Exploring
+
+- Modern JavaScript and TypeScript Development
+- Advanced React Development
+- Node.js and NestJS
+- Enterprise Backend Architecture
 - ASP.NET Core Web API
-- System design and software architecture
-- Cloud technologies and application deployment
+- Scalable Application Design
 
 ---
 
-## GitHub Overview
+### GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyi-nyi-lynn&show_icons=true&hide_border=true&theme=transparent)
 
@@ -100,10 +97,11 @@ An automated movie content management and publishing system built on serverless 
 
 ---
 
-## Connect With Me
+### Connect With Me
 
-[GitHub](https://github.com/nyi-nyi-lynn)
+- **Email:** nyinyilynn163@gmail.com
+- **GitHub:** [nyi-nyi-lynn](https://github.com/nyi-nyi-lynn)
 
 ---
 
-*Driven by curiosity, built through creativity, and improved through continuous learning.*
+*Building meaningful software through curiosity, creativity, and continuous learning.*
